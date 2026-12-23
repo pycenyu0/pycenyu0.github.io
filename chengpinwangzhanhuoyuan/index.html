@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成品网站货源入口_一手成品站供货_网站源码批发平台</title>
+<meta name="description" content="成品网站货源入口，提供一手成品站供货、网站源码批发与分销代发货源，覆盖企业站、商城站、营销落地页，自助下单、批量采购、稳定售后。">
+<meta name="keywords" content="成品网站货源入口,成品网站货源,成品站供货,网站源码批发,成品网站代理,建站货源">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="成品网站货源入口_一手成品站供货_网站源码批发平台">
+<meta property="og:description" content="成品网站货源入口，一手成品站供货与网站源码批发平台，自助下单、分销代发、批量采购更省心。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4b6e;
+  --brand-2:#2f7fa8;
+  --brand-3:#8fd0e6;
+  --accent:#e0713a;
+  --ink:#152029;
+  --ink-2:#3d4d59;
+  --muted:#6a7a86;
+  --line:#dde6ec;
+  --bg:#f3f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(21,32,41,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-3);color:var(--ink)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--brand-3) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.42rem .78rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);font-weight:500;
+  transition:background .18s,color .18s;
+}
+nav.main a:hover,nav.main a:focus{background:#e2eef6;color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.top-cta{
+  display:inline-block;background:var(--accent);color:#fff;padding:.5rem 1rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:filter .18s,transform .18s;
+}
+.top-cta:hover{color:#fff;filter:brightness(1.08);transform:translateY(-1px)}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .9rem;font-size:.88rem;width:170px;
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,168,.15);outline:none}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.45rem .95rem;font-size:.88rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#e8f3f9 0%,#f3f7fa 55%,#eef6f9 100%)}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;font-size:.98rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,75,110,.25)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c9dde8}
+.btn-ghost:hover{background:#eaf3f9;color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(31,75,110,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem .6rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:46em;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;letter-spacing:.4px}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand-2);letter-spacing:2px;margin-bottom:.5rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid #c9dde8;background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--muted);margin:-.9rem 0 1.2rem}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,75,110,.14);border-color:#bcd8e6}
+.card h3{margin:.1rem 0 .5rem;font-size:1.06rem;color:var(--brand)}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem}
+.card .tagline{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.price{font-weight:800;color:var(--brand);font-size:1rem}
+.price small{font-weight:500;color:var(--muted);font-size:.78rem}
+.mini-btn{
+  border:1px solid #c9dde8;background:#fff;color:var(--brand);border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;
+  transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.done{background:#e7f5ea;border-color:#9ad3a8;color:#2f7a44}
+.mini-btn.liked{background:#fdece6;border-color:#e9a68c;color:#c2501f}
+
+/* Product list */
+.product-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.prod{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.prod:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,75,110,.14)}
+.prod img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.prod-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.prod-body h3{font-size:1rem;margin:.2rem 0 .4rem;color:var(--ink)}
+.prod-body p{font-size:.88rem;color:var(--muted);margin:0 0 .8rem}
+.pill{display:inline-block;font-size:.74rem;background:#eaf3f9;color:var(--brand);border-radius:999px;padding:.15rem .6rem;font-weight:600}
+.prod-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .icon{transition:transform .2s;color:var(--brand-2);font-weight:800}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a .inner{padding:0 1.2rem 1rem}
+
+/* Comments */
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin-bottom:.8rem;
+}
+.comment header{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));display:grid;place-items:center;color:#fff;font-weight:700;font-size:.85rem}
+.comment .who{font-weight:700;font-size:.92rem}
+.comment .when{font-size:.78rem;color:var(--muted)}
+.comment p{margin:.2rem 0 .7rem;font-size:.92rem;color:var(--ink-2)}
+.comment-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+
+/* Notice / toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);background:var(--ink);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:200;opacity:0;transition:all .3s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,25,33,.55);display:none;z-index:150;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:88vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .7rem;font-size:1.15rem;color:var(--brand)}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal label{display:block;font-size:.86rem;color:var(--ink-2);margin:.7rem 0 .3rem;font-weight:600}
+.modal input,.modal select,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.92rem;font-family:inherit;
+}
+.modal textarea{min-height:92px;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+.modal .btn{padding:.55rem 1.2rem;font-size:.9rem}
+
+/* Footer */
+footer.site{background:#12303f;color:#c9dbe6;padding:2.8rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site a{color:#a9c6d6}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2}
+footer.site p{font-size:.9rem;margin:0 0 .7rem;color:#a9c6d6}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8bacbe;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,75,110,.35);display:none;z-index:60;
+}
+.back-top.show{display:block}
+.back-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.8rem}
+  .grid-3,.product-list{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .nav-toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;width:100%}
+  nav.main a{padding:.7rem 1.2rem;border-radius:0}
+  .search-box{width:100%;margin:0}
+  .nav-bar{flex-wrap:wrap;position:relative}
+  .top-cta{display:none}
+  .grid-3,.grid-2,.product-list,.steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="mark">成品</span>成品网站货源入口</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">货源概览</a></li>
+        <li><a href="#supply">货源分类</a></li>
+        <li><a href="#products">热销成品站</a></li>
+        <li><a href="#flow">采购流程</a></li>
+        <li><a href="#guide">采购指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索成品站货源，如商城站" aria-label="搜索成品站货源">
+      <button type="submit">搜索</button>
+    </form>
+    <a class="top-cta" href="#flow">进入货源入口</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="about">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">一手成品站供货 · 稳定分销货源</span>
+      <h1>成品网站货源入口：一站式<em>成品站供货</em>与<em>网站源码批发</em>平台</h1>
+      <p class="lead">从企业展示站、跨境电商站到营销落地页，成品网站货源入口把经过筛选与实战验证的整套成品网站集中呈现。买家可自助下单，代理与工作室可开放分销代发，批量采购享受阶梯价格，交付含源码、数据脚本与部署说明。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">浏览热销货源</a>
+        <a class="btn btn-ghost" href="#supply">查看分类报价</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>3200+</b><span>在库成品站</span></div>
+        <div class="stat"><b>180+</b><span>合作供货团队</span></div>
+        <div class="stat"><b>12h</b><span>平均交付时效</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=70" alt="成品网站货源入口后台数据看板，展示成品站供货数量与成交趋势" loading="lazy" width="1000" height="750">
+    </figure>
+  </div>
+</section>
+
+<section class="alt" id="supply">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">SUPPLY CATEGORY</span>
+      <h2>成品站货源分类与批发价格</h2>
+      <p>成品网站货源入口按站点用途划分六条主力供货线，所有货源均为可交付源码的完整站点，包含前端页面、后台管理、部署文档与安全加固记录，支持二次开发。以下价格为首单参考价，代理与批量采购另有阶梯优惠。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tagline">企业站供货线</span>
+        <h3>企业展示成品站</h3>
+        <p>面向制造业、贸易与本地服务型企业，含首页、产品中心、案例、新闻与表单获客模块，SEO 基础配置到位，可直接替换品牌素材上线。</p>
+        <div class="card-meta"><span class="price">￥680<small> 起</small></span><button class="mini-btn fav" data-name="企业展示成品站">收藏</button></div>
+      </article>
+      <article class="card">
+        <span class="tagline">商城供货线</span>
+        <h3>独立电商成品站</h3>
+        <p>覆盖跨境与国内零售场景，商品管理、购物车、订单流、优惠券与支付对接齐全，兼容主流支付通道，支持多语言切换与运费模板配置。</p>
+        <div class="card-meta"><span class="price">￥1980<small> 起</small></span><button class="mini-btn fav" data-name="独立电商成品站">收藏</button></div>
+      </article>
+      <article class="card">
+        <span class="tagline">营销供货线</span>
+        <h3>落地页转化成品站</h3>
+        <p>针对投放渠道打造的短链路落地页，表单回传、落地统计与A/B版本切换均已内置，适合广告投放、私域引流与活动招商使用。</p>
+        <div class="card-meta"><span class="price">￥420<small> 起</small></span><button class="mini-btn fav" data-name="落地页转化成品站">收藏</button></div>
+      </article>
+      <article class="card">
+        <span class="tagline">内容供货线</span>
+        <h3>资讯门户成品站</h3>
+        <p>多栏目内容架构，支持频道管理、标签聚合、作者体系与评论审核，配套采集与定时发布工具，适合媒体矩阵与行业资讯站群。</p>
+        <div class="card-meta"><span class="price">￥1260<small> 起</small></span><button class="mini-btn fav" data-name="资讯门户成品站">收藏</button></div>
+      </article>
+      <article class="card">
+        <span class="tagline">本地生活供货线</span>
+        <h3>本地到店成品站</h3>
+        <p>含门店展示、在线预约、团购核销与地图导航，适配餐饮、美业与教培行业，移动端交互优先，加载体积经过压缩优化。</p>
+        <div class="card-meta"><span class="price">￥890<small> 起</small></span><button class="mini-btn fav" data-name="本地到店成品站">收藏</button></div>
+      </article>
+      <article class="card">
+        <span class="tagline">工具供货线</span>
+        <h3>查询工具成品站</h3>
+        <p>面向行业查询、报价计算与资料下载等场景，内置可配置的查询逻辑与权限点，接口层清晰，便于二次开发扩展业务字段。</p>
+        <div class="card-meta"><span class="price">￥760<small> 起</small></span><button class="mini-btn fav" data-name="查询工具成品站">收藏</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">HOT SUPPLY</span>
+      <h2>本周热销成品站货源</h2>
+      <p>以下货源由成品网站货源入口在库审核后上架，库存状态实时同步，支持查看演示环境。可按类型筛选，页面内搜索框支持关键词过滤。</p>
+    </div>
+    <div class="chips" id="chips" role="tablist" aria-label="货源类型筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="企业">企业站</button>
+      <button class="chip" data-filter="商城">商城站</button>
+      <button class="chip" data-filter="营销">营销站</button>
+      <button class="chip" data-filter="资讯">资讯站</button>
+      <button class="chip" data-filter="本地">本地站</button>
+    </div>
+    <p class="filter-note" id="filterNote" aria-live="polite"></p>
+    <div class="product-list" id="productList">
+      <article class="prod" data-type="企业">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="精密制造企业成品站首页展示，含产品与资质模块" loading="lazy" width="700" height="440">
+        <div class="prod-body">
+          <span class="pill">企业站</span>
+          <h3>精密制造企业成品站</h3>
+          <p>六页结构，含产品参数筛选与资质展示，适合装备制造与加工企业。</p>
+          <div class="prod-actions">
+            <span class="price">￥760</span>
+            <button class="mini-btn like" data-count="48">赞 48</button>
+            <button class="mini-btn copy" data-link="https://example.com/supply/enterprise-01">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="prod" data-type="商城">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" alt="跨境零售商城成品站商品列表页展示，含多语言切换" loading="lazy" width="700" height="440">
+        <div class="prod-body">
+          <span class="pill">商城站</span>
+          <h3>跨境零售商城成品站</h3>
+          <p>多语言、多币种与运费模板齐全，支持支付通道插件化接入。</p>
+          <div class="prod-actions">
+            <span class="price">￥2180</span>
+            <button class="mini-btn like" data-count="127">赞 127</button>
+            <button class="mini-btn copy" data-link="https://example.com/supply/shop-01">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="prod" data-type="营销">
+        <img src="https://images.unsplash.com/photo-1533750516457-a7f992034fec?auto=format&fit=crop&w=700&q=70" alt="招商加盟营销落地页成品站展示，含表单转化模块" loading="lazy" width="700" height="440">
+        <div class="prod-body">
+          <span class="pill">营销站</span>
+          <h3>招商加盟落地页成品站</h3>
+          <p>三段式转化结构，表单回传与落地统计内置，投放后即可收线索。</p>
+          <div class="prod-actions">
+            <span class="price">￥420</span>
+            <button class="mini-btn like" data-count="86">赞 86</button>
+            <button class="mini-btn copy" data-link="https://example.com/supply/landing-01">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="prod" data-type="资讯">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=700&q=70" alt="行业资讯门户成品站频道页展示，含标签聚合与评论" loading="lazy" width="700" height="440">
+        <div class="prod-body">
+          <span class="pill">资讯站</span>
+          <h3>行业资讯门户成品站</h3>
+          <p>多频道内容架构，标签聚合与作者体系完整，附带采集发布工具。</p>
+          <div class="prod-actions">
+            <span class="price">￥1320</span>
+            <button class="mini-btn like" data-count="64">赞 64</button>
+            <button class="mini-btn copy" data-link="https://example.com/supply/media-01">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="prod" data-type="本地">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="餐饮门店本地生活成品站展示，含在线预约与团购核销" loading="lazy" width="700" height="440">
+        <div class="prod-body">
+          <span class="pill">本地站</span>
+          <h3>餐饮门店预约成品站</h3>
+          <p>在线预约、团购核销与地图导航一体，移动端首屏加载迅速。</p>
+          <div class="prod-actions">
+            <span class="price">￥960</span>
+            <button class="mini-btn like" data-count="73">赞 73</button>
+            <button class="mini-btn copy" data-link="https://example.com/supply/local-01">复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="prod" data-type="企业">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=700&q=70" alt="专业服务机构公司站成品站方案页展示，含团队与案例" loading="lazy" width="700" height="440">
+        <div class="prod-body">
+          <span class="pill">企业站</span>
+          <h3>专业服务机构网站成品站</h3>
+          <p>方案栏目与案例库联动，适合咨询、设计与财税类服务机构使用。</p>
+          <div class="prod-actions">
+            <span class="price">￥820</span>
+            <button class="mini-btn like" data-count="55">赞 55</button>
+            <button class="mini-btn copy" data-link="https://example.com/supply/service-01">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">ORDER FLOW</span>
+      <h2>成品网站货源入口采购流程</h2>
+      <p>从选型到上线交付全程四步完成，订单状态与文件下载在后台实时可见。代理分销可申请货源权限，独立店铺展示自有品牌，发货与售后由货源入口统一支撑。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>注册并开通货源权限</h3>
+        <p>提交基本信息后即可查看在库成品站清单与演示地址，普通买家与代理渠道可分别选择对应权限。</p>
+      </div>
+      <div class="step">
+        <h3>选型与自助下单</h3>
+        <p>按站点类型、语言版本与功能模块筛选，确认库存后自助下单，批量采购自动匹配阶梯报价。</p>
+      </div>
+      <div class="step">
+        <h3>支付与授权确认</h3>
+        <p>支付完成后系统生成独立授权编号，非独占货源按授权编号管理使用范围，独占货源即时下架锁库。</p>
+      </div>
+      <div class="step">
+        <h3>源码交付与部署</h3>
+        <p>按所选部署方式生成交付包，含源码文件、数据库脚本与部署文档，遇到环境问题可提交工单处理。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">BUYER GUIDE</span>
+      <h2>挑选成品站货源的实用判断</h2>
+      <p>成品网站货源入口的买家多数来自建站工作室、广告投放团队与中小企业。选货源时不必只看价格，页面结构是否贴合业务路径、后台是否便于维护、素材是否可干净替换，才是长期使用的关键。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>看结构是否贴合业务路径</h3>
+        <p>企业站要能把产品能力与资质证明放在首屏可及位置，商城站要保证从分类到结算的动线不超过四步，落地页则要求一个明确的核心动作。结构错位的货源，即便便宜，后续改写成本也高。</p>
+      </article>
+      <article class="card">
+        <h3>看后台维护的顺手程度</h3>
+        <p>交付给客户的站点，后台字段应尽量贴近客户的表达习惯。商品、案例、新闻等模块的表单不宜层层嵌套，权限点要能区分编辑与审核，避免每次改字都依赖开发者。</p>
+      </article>
+      <article class="card">
+        <h3>看素材与载体的替换成本</h3>
+        <p>优质货源会预留统一的素材位与规范的后台占位，图片尺寸与文字长度都有明确限量提示。替换品牌资料时不需要再改动版式，这一点直接决定上线周期。</p>
+      </article>
+      <article class="card">
+        <h3>看性能与基础整备情况</h3>
+        <p>在库货源统一做过图片压缩、脚本合并与缓存策略配置，首页渲染结构与元信息也已整理。验收时可以用移动网络实测首屏，判断是否满足实际投放环境。</p>
+      </article>
+      <article class="card">
+        <h3>看授权边界与售后条款</h3>
+        <p>自用、代发与独占三类授权对应不同价格，下单前应确认是否允许二次销售、是否提供后续版本更新以及工单响应时长，避免后期出现使用范围的争议。</p>
+      </article>
+      <article class="card">
+        <h3>看同类型货源的对比样本</h3>
+        <p>成品网站货源入口对同一类型的货源通常保留三到五个版本，便于横向比较栏目深度、交互复杂度与轻量程度。用实际演示地址对照，比阅读功能清单更可靠。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于成品网站货源入口的常见问题</h2>
+      <p>以下问题来自近期咨询记录，点击标题可展开查看说明。若仍有疑问，可通过页面底部的联系渠道提交工单。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成品网站货源入口里的货源是全新搭建的吗？<span class="icon">+</span></button>
+        <div class="faq-a"><div class="inner">在库货源均按统一交付标准整理，页面结构、后台模块与部署文档成套提供，交付时包含完整源码与数据库脚本，可作为全新项目直接投入使用并进行二次开发。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">代理分销需要额外申请吗？<span class="icon">+</span></button>
+        <div class="faq-a"><div class="inner">需要在账号内申请渠道货源权限，通过后可在自有店铺展示货源清单并获取对应代发价格，订单由平台统一交付与售后，代理侧无需自行备货。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">批量采购如何获得阶梯报价？<span class="icon">+</span></button>
+        <div class="faq-a"><div class="inner">同一账号下单数量达到对应档位后，系统在结算页自动折算阶梯价格，同时生成采购明细，方便工作室与机构按项目核算成本。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">交付后的部署遇到问题怎么办？<span class="icon">+</span></button>
+        <div class="faq-a"><div class="inner">订单页可提交工单并附上环境信息，平台侧根据授权编号核验后协助排查。常见运行环境差异问题通常可通过部署文档中的对照清单快速解决。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">货源支持二次开发和品牌替换吗？<span class="icon">+</span></button>
+        <div class="faq-a"><div class="inner">自用与代发授权均允许在授权范围内进行二次开发和品牌素材替换，涉及模块新增或版本升级时，可在订单内提交需求说明以获得对应支持。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="voices">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">BUYER VOICES</span>
+      <h2>采购者的使用反馈</h2>
+      <p>反馈来自近期成品站采购订单的回收记录，可点赞、收藏或复制链接分享给团队同事查看。</p>
+    </div>
+    <div id="commentList">
+      <article class="comment">
+        <header><span class="avatar">陈</span><div><div class="who">陈工 · 建站工作室</div><div class="when">2026-11-28</div></div></header>
+        <p>在成品网站货源入口拿了一个制造企业站，后台字段改名很直接，客户看了两轮只调了文案，半个月完成交付，比以往从零搭省了不少时间。</p>
+        <div class="comment-actions">
+          <button class="mini-btn like" data-count="31">赞 31</button>
+          <button class="mini-btn fav" data-name="陈工的反馈">收藏</button>
+          <button class="mini-btn copy" data-link="https://example.com/voices/01">复制链接</button>
+        </div>
+      </article>
+      <article class="comment">
+        <header><span class="avatar">李</span><div><div class="who">李女士 · 投放团队</div><div class="when">2026-11-20</div></div></header>
+        <p>落地页货源的表单回传接得很干净，替换素材后投放第三天就有线索进来。想找同类版本做测试，筛选功能用起来也顺手。</p>
+        <div class="comment-actions">
+          <button class="mini-btn like" data-count="44">赞 44</button>
+          <button class="mini-btn fav" data-name="李女士的反馈">收藏</button>
+          <button class="mini-btn copy" data-link="https://example.com/voices/02">复制链接</button>
+        </div>
+      </article>
+      <article class="comment">
+        <header><span class="avatar">周</span><div><div class="who">周先生 · 跨境零售</div><div class="when">2026-11-12</div></div></header>
+        <p>商城站的多语言配置比我预想的完整，运费模板和优惠券规则都能自己调。批量下单时阶梯价直接生效，结算明细也很清楚。</p>
+        <div class="comment-actions">
+          <button class="mini-btn like" data-count="58">赞 58</button>
+          <button class="mini-btn fav" data-name="周先生的反馈">收藏</button>
+          <button class="mini-btn copy" data-link="https://example.com/voices/03">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>成品网站货源入口</h4>
+        <p>专注成品站供货与网站源码批发的货源平台，提供企业站、商城站、营销落地页、资讯门户与本地到店站点的成套交付，支持代理分销与批量采购。</p>
+      </div>
+      <div>
+        <h4>货源入口</h4>
+        <ul>
+          <li><a href="#supply">货源分类报价</a></li>
+          <li><a href="#products">热销成品站</a></li>
+          <li><a href="#flow">采购与交付</a></li>
+          <li><a href="#guide">选型判断</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">采购者反馈</a></li>
+          <li><a href="#" id="submitEntry">提交货源需求</a></li>
+          <li><a href="#about">平台说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <p>渠道申请：channel@example.com</p>
+        <p>工单支持：support@example.com</p>
+        <p>工作日 09:00 - 21:00</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 成品网站货源入口 · 成品站供货与网站源码批发平台</span>
+      <span>页面信息更新于 2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交货源需求</h3>
+    <p>填写站点类型与大致需求，平台会按货源匹配情况回复可选方案与报价档位。</p>
+    <form id="submitForm">
+      <label for="mType">站点类型</label>
+      <select id="mType">
+        <option>企业展示成品站</option>
+        <option>独立电商成品站</option>
+        <option>落地页转化成品站</option>
+        <option>资讯门户成品站</option>
+        <option>本地到店成品站</option>
+        <option>查询工具成品站</option>
+      </select>
+      <label for="mContact">联系方式</label>
+      <input id="mContact" type="text" placeholder="邮箱或手机号" required>
+      <label for="mNote">补充说明</label>
+      <textarea id="mNote" placeholder="例如：需要中英文站点、希望附带部署文档……"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="modalClose">取消</button>
+        <button type="submit" class="btn btn-primary">提交需求</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"成品网站货源入口",
+      "url":"https://example.com/",
+      "description":"成品网站货源入口，提供一手成品站供货、网站源码批发与分销代发货源。",
+      "contactPoint":[{"@type":"ContactPoint","contactType":"customer service","email":"support@example.com","areaServed":"CN"}]
+    },
+    {
+      "@type":"WebSite",
+      "name":"成品网站货源入口",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"成品网站货源入口里的货源是全新搭建的吗？","acceptedAnswer":{"@type":"Answer","text":"在库货源均按统一交付标准整理，页面结构、后台模块与部署文档成套提供，交付时包含完整源码与数据库脚本。"}},
+        {"@type":"Question","name":"代理分销需要额外申请吗？","acceptedAnswer":{"@type":"Answer","text":"需要申请渠道货源权限，通过后可在自有店铺展示货源清单并获取代发价格。"}},
+        {"@type":"Question","name":"批量采购如何获得阶梯报价？","acceptedAnswer":{"@type":"Answer","text":"同一账号下单数量达到档位后系统自动折算阶梯价格，并生成采购明细。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 类型筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var prods=document.querySelectorAll('#productList .prod');
+  var note=document.getElementById('filterNote');
+  function applyFilter(type,keyword){
+    keyword=(keyword||'').trim().toLowerCase();
+    var shown=0;
+    prods.forEach(function(p){
+      var matchType=type==='all'||p.dataset.type===type;
+      var text=p.textContent.toLowerCase();
+      var matchKw=!keyword||text.indexOf(keyword)>-1;
+      var ok=matchType&&matchKw;
+      p.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    note.textContent='当前显示 '+shown+' 条成品站货源'+(keyword?'（关键词：'+keyword+'）':'')+'。';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      applyFilter(c.dataset.filter,document.getElementById('searchInput').value);
+    });
+  });
+  applyFilter('all','');
+
+  /* 搜索 */
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var kw=searchInput.value.trim();
+    var active=document.querySelector('.chip.active');
+    applyFilter(active?active.dataset.filter:'all',kw);
+    if(kw){
+      var visible=Array.prototype.filter.call(prods,function(p){return p.style.display!=='none';});
+      toast(visible.length?('已为你筛选 '+visible.length+' 条相关货源'):'未找到匹配货源，可尝试“商城”或“营销”等关键词');
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+    }else{
+      toast('请输入货源关键词再搜索');
+    }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.mini-btn');
+    if(!btn)return;
+
+    if(btn.classList.contains('like')){
+      var base=parseInt(btn.dataset.count||'0',10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.dataset.count=base-1;
+        btn.textContent='赞 '+(base-1);
+      }else{
+        btn.classList.add('liked');
+        btn.dataset.count=base+1;
+        btn.textContent='赞 '+(base+1);
+      }
+      return;
+    }
+
+    if(btn.classList.contains('fav')){
+      if(btn.classList.contains('done')){
+        btn.classList.remove('done');
+        btn.textContent='收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('done');
+        btn.textContent='已收藏';
+        toast('已收藏'+(btn.dataset.name?'：'+btn.dataset.name:''));
+      }
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var link=btn.dataset.link||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          btn.textContent='已复制';
+          toast('链接已复制到剪贴板');
+          setTimeout(function(){btn.textContent='复制链接';},1600);
+        }).catch(function(){
+          toast('复制失败，请手动复制：'+link);
+        });
+      }else{
+        toast('当前浏览器不支持自动复制，链接：'+link);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?ans.scrollHeight+20+'px':'0';
+    });
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var submitEntry=document.getElementById('submitEntry');
+  function openModal(){mask.classList.add('show');}
+  function closeModal(){mask.classList.remove('show');}
+  submitEntry.addEventListener('click',function(e){e.preventDefault();openModal();});
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    toast('需求已提交，平台会按货源匹配情况回复');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>400);
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
